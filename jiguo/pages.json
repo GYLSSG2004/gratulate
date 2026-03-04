@@ -1,0 +1,167 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		
+		{
+			"path": "pages/home/home",
+			"style": {
+				"navigationBarTitleText": "主页",
+				"app-plus": {
+					"titleNView": {
+						
+					}
+				}
+			}
+		},
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "uni-app"
+			}
+		},
+		{
+			"path": "pages/cool/cool",
+			"style": {
+				"navigationBarTitleText": "酷玩"
+			}
+		},
+		
+		{
+			"path": "pages/try/try",
+			"style": {
+				"navigationBarTitleText": "使用"
+			}
+		},
+		{
+			"path": "pages/mine/mine",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/search/search",
+			"style": {
+				"navigationBarTitleText": "搜索",
+				"app-plus": {
+					"titleNView": {
+						"backgroundColor": "#3cc51f",
+						"searchInput": {
+							"autoFocus": true,
+							"placeholder": "请输入关键字",
+							"placeholderColor": "#ffff00",
+							"align": "left",
+							"borderRadius": "30rpx"
+						},
+						"buttons": [
+							{
+								"type": "none",
+								"text": "取消",
+								"fontSize": "32rpx",
+								"fontWeight": "bold",
+								"color": "#ffffff"
+							},
+							{
+								"type": "none",
+								"text": "搜索",
+								"fontSize": "32rpx",
+								"fontWeight": "bold",
+								"color": "#ffffff"
+							}
+						]
+					}
+				}
+			}
+		},
+		{
+			"path": "pages/report/report",
+			"style": {
+				"navigationBarTitleText": "报告"
+			}
+		},
+		{
+			"path": "pages/cooldetial/cooldetial",
+			"style": {
+				"navigationBarTitleText": "酷玩详情"
+			}
+		},
+		{
+			"path": "pages/guidedetail/guidedetail",
+			"style": {
+				"navigationBarTitleText": "导购详情"
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "",
+				"app-plus": {
+					"titleNView": false
+				}
+			}
+		},
+		{
+			"path": "pages/reg/reg",
+			"style": {
+				"navigationBarTitleText": "",
+				"app-plus": {
+					"titleNView": false
+				}
+			}
+		},{
+			"path": "pages/try/detail",
+			"style": {
+				"navigationBarTitleText": "试用详情"
+			}
+		},
+		
+		{
+			"path": "pages/report/detail",
+			"style": {
+				"navigationBarTitleText": "报告详情"
+			}
+		}
+		
+
+		
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {},
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#3cc51f",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [{
+			"pagePath": "pages/home/home",
+			"iconPath": "/static/image/shouye.png",
+			"selectedIconPath": "/static/image/home_hl.png",
+			"text": "首页"
+		}, {
+			"pagePath": "pages/cool/cool",
+			"iconPath": "/static/image/shangpin.png",
+			"selectedIconPath": "/static/image/cool_hl.png",
+			"text": "酷玩"
+		},{
+			"pagePath": "pages/try/try",
+			"iconPath": "/static/image/mianfeishiyong.png",
+			"selectedIconPath": "/static/image/try_hl.png",
+			"text": "试用"
+		},
+		{
+		  "pagePath": "pages/report/report",
+		  "iconPath": "/static/image/mianfeishiyong.png",
+		  "selectedIconPath": "/static/image/try_hl.png",
+		  "text": "报告"
+		},{
+			"pagePath": "pages/mine/mine",
+			"iconPath": "/static/image/wode.png",
+			"selectedIconPath": "/static/image/mine_hl.png",
+			"text": "我的"
+		}]
+	}
+
+}

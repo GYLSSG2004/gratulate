@@ -1,0 +1,55 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 5102152 */
+  src: url('iconfont.woff2?t=1767425166454') format('woff2'),
+       url('iconfont.woff?t=1767425166454') format('woff'),
+       url('iconfont.ttf?t=1767425166454') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-home:before {
+  content: "\e602";
+}
+
+.icon-huo:before {
+  content: "\e66c";
+}
+
+.icon-tubiaozhizuomoban:before {
+  content: "\e60a";
+}
+
+.icon-shangpin:before {
+  content: "\e65b";
+}
+
+.icon-shiyong:before {
+  content: "\e636";
+}
+
+.icon-fangdajing:before {
+  content: "\e848";
+}
+
+.icon-dianzan:before {
+  content: "\e62a";
+}
+
+.icon-wode:before {
+  content: "\e605";
+}
+
+.icon-comment:before {
+  content: "\e674";
+}
+
+.icon-guild:before {
+  content: "\e6c9";
+}
+
